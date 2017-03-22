@@ -15,3 +15,9 @@ https://en.wikipedia.org/wiki/Mathematics
 https://en.wikipedia.org/wiki/Biology
 
 https://en.wikipedia.org/wiki/Physics
+
+http://sciencebois.me/Calculus.html
+
+http://www.livescience.com/474-controversy-evolution-works.html
+
+http://www.space.com/17661-theory-general-relativity.html
