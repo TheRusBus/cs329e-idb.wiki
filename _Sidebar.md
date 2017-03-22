@@ -6,6 +6,8 @@
 
 [Splash Page](https://github.com/TheRusBus/cs329e-idb/wiki/Splash-Page)
 
+[Scientific Fields](https://github.com/TheRusBus/cs329e-idb/wiki/Scientific-Fields)
+
 [Scientists](https://github.com/TheRusBus/cs329e-idb/wiki/Scientists)
 
 [Hosting](https://github.com/TheRusBus/cs329e-idb/wiki/Hosting)
