@@ -9,3 +9,9 @@ https://www.britannica.com/biography/Charles-Darwin
 https://en.wikipedia.org/wiki/Albert_Einstein
 
 https://www.britannica.com/biography/Albert-Einstein
+
+https://en.wikipedia.org/wiki/Mathematics
+
+https://en.wikipedia.org/wiki/Biology
+
+https://en.wikipedia.org/wiki/Physics
