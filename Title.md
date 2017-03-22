@@ -2,7 +2,7 @@
 
 <pre>Group Name: Science Bois  
 Group Members: Dylan Cooledge  
-               Rusty Gates  
+               Russell Gates  
                Tomi Olubeko  
                Avery Pawelek  
                Negin Rahbar</pre>
