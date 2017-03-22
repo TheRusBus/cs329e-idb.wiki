@@ -1,4 +1,4 @@
-The motivation behind our website is to education users on some major scientific fields and on some of the most influential scientists and impactful scientific discoveries in history. By providing a well organized accumulation  of this information, we can act as a quick resource for a curious-minded audience.  
+The motivation behind our website is to education users on a few major scientific fields and on some of the most influential scientists and impactful scientific discoveries in history. By providing a well organized accumulation  of this information, we can act as a quick resource for a curious-minded audience.  
 
 The group we are aiming to target is comprised of students and general lovers of science. This was the motivation behind setting up an easy to navigate, no frills website which could be effortlessly accessed by anyone. Our website is comprised on a splash page, an about page giving information on the creators, a main overview page for each of the three categories addressed, and a more detailed individual page for each of the three subcategories.
 
