@@ -1,0 +1,5 @@
+## Main Page
+The main page for the Scientists category has a table that provides an overview of the three scientists which our website focuses on. Basic and interesting attributes are highlighted in this table so as to act as a quick reference on each individual. The the eight categories include picture, name, date of birth and date of death, discoveries/theories/inventions, accolades, field of study, influences, and biography. Each scientist has a link on their name which navigates the user to the page for that scientist. Wherever it is relevant to the individual scientist, this table also includes links to other sections of the webpage that highlight those topics. 
+
+## Individual Page
+The individual page for each scientist has a detailed account of the categories which were introduced in the main category page. This includes an account of life of the scientist and his major discoveries. Within the account, links occur to the scientific fields which the scientist worked in and the discoveries the scientist made.
