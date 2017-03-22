@@ -1,4 +1,4 @@
-##Welcome to the GitHub Wiki page of 
+## Welcome to the Science Bois GitHub Wiki page! 
 
 <pre>Group Name: Science Bois  
 Group Members: Dylan Cooledge  
