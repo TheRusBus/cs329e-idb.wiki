@@ -10,6 +10,8 @@
 
 [Scientists](https://github.com/TheRusBus/cs329e-idb/wiki/Scientists)
 
+[Theories Discoveries](https://github.com/TheRusBus/cs329e-idb/wiki/Theories-Discoveries)
+
 [Hosting](https://github.com/TheRusBus/cs329e-idb/wiki/Hosting)
 
 [Citations](https://github.com/TheRusBus/cs329e-idb/wiki/Citations)
