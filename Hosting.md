@@ -11,3 +11,5 @@ Next you go to the dashboard of your Namecheap account and click on the domain l
 +     Type: CNAME Record; Host: www; Value/IP Address: username.github.io; TTL: Automatic.
 
 The page should now be setup, though it may take about 30 minutes to an hour until the URL will redirect to the Github Pages webpage.
+
+For the final phase of this project, we plan on setting up our website using Digital Ocean.
