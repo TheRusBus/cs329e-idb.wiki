@@ -14,10 +14,10 @@ Finally, we list the tools we used with brief descriptions of each and links to 
 
 These tools are:
 
-HTML
+-HTML
 
-CSS
+-CSS
 
-Javascript
+-Javascript
 
-Bootstrap
+-Bootstrap
