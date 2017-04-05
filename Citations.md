@@ -21,3 +21,9 @@ http://sciencebois.me/Calculus.html
 http://www.livescience.com/474-controversy-evolution-works.html
 
 http://www.space.com/17661-theory-general-relativity.html
+
+https://en.wikipedia.org/wiki/Turing_test
+
+https://en.wikipedia.org/wiki/Heliocentrism
+
+https://en.wikipedia.org/wiki/Dynamite
