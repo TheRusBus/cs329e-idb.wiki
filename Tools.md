@@ -4,4 +4,4 @@ The front-end of the website is implemented using static HTML, CSS and Javascrip
 
 ## Back-End Tools
 
-There are currently no back-end tools for this project.
+There are currently no back-end tools for this project. For the final phase of this project, we plan on using Flask for the back-end.
