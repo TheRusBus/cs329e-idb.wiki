@@ -1,5 +1,5 @@
-What did we do well?
-
+What did we do well?  
+We met as a group at least five times per project and communicated well.  
 
 What did we learn?
 
