@@ -1,10 +1,10 @@
 What did we do well?  
-We met as a group at least five times per project and communicated well.  
+We met as a group at least five times per project and communicated well throughout the weeks.  
 
-What did we learn?
+What did we learn?  
 
 
-What can we do better?
+What can we do better?  
 
 
 What puzzles us?  
