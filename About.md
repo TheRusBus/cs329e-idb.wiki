@@ -23,3 +23,7 @@ These tools are:
 -Javascript
 
 -Bootstrap
+
+-Flask
+
+-Digital Ocean
