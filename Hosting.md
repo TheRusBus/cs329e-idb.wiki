@@ -10,9 +10,9 @@ After acquiring the domain name of choice, create a new text file on the GitHub 
 
 Next you go to the dashboard of your Namecheap account and click on the domain list tab to show a list of your domain names. Click on the "Manage" button for the desired name and select the "Advanced DNS" option. You'll need to add/adjust the records as follows:
 
-+     Type: A Record; Host: @; Value/IP Address: 192.30.252.153; TTL: Automatic.
-+     Type: A Record; Host: @; Value/IP Address: 192.30.252.154; TTL: Automatic.
-+     Type: CNAME Record; Host: www; Value/IP Address: username.github.io; TTL: Automatic.
+      Type: A Record; Host: @; Value/IP Address: 192.30.252.153; TTL: Automatic.
+      Type: A Record; Host: @; Value/IP Address: 192.30.252.154; TTL: Automatic.
+      Type: CNAME Record; Host: www; Value/IP Address: username.github.io; TTL: Automatic.
 
 The page should now be setup, though it may take about 30 minutes to an hour until the URL will redirect to the GitHub Pages webpage.
 
@@ -36,18 +36,18 @@ Once all of this is entered, click "Create". You should receive an email listing
 Use SSH to login to your Droplet on Digital Ocean:
 you will be prompted to change your password
 
-+    ssh root@<your_ip_address>
+      ssh root@<your_ip_address>
 
 Update and install apache:
 
-+    sudo apt-get update
-+    sudo apt-get install apache2
+      sudo apt-get update
+      sudo apt-get install apache2
 
 Install Web Server Gateway Interface(WSGI):
 
-+    sudo apt-get install libapache2-mod-wsgi python-dev
+      sudo apt-get install libapache2-mod-wsgi python-dev
 
 Enable mod_wsgi with:
 
-+    sudo a2enmod wsgi
+      sudo a2enmod wsgi
 
