@@ -135,8 +135,8 @@ To check if everything is working properly, activate your virtual environment an
 If you get a message saying “Address already in use” or you want to stop and restart your
 application, use the following steps:
 
-+     Enter the command: lsof –i:80 This will display all currently running processes. If your website is running properly it will be listed with the command of “python” and <your_server’s_IP>:http (LISTEN) as its name. When initially setting up your server, if you received an “address already in use” message you will probably see several “apache2” commands listed.
-+     Kill currently running processes: kill <PID> Each running process in the list shown after the lsof command will have a PID number. Use that number to stop that process with the kill command. Stop any processes associated with python or apache2.
-+     Restart web application: python app.py & (within the virtual environment) Move back into your main project directory, activate the virtual environment, and start the web application. You should now be able to access your website in a web browser using its IP address or domain name.
+*    Enter the command: lsof –i:80 This will display all currently running processes. If your website is running properly it will be listed with the command of “python” and <your_server’s_IP>:http (LISTEN) as its name. When initially setting up your server, if you received an “address already in use” message you will probably see several “apache2” commands listed.
+*    Kill currently running processes: kill <PID> Each running process in the list shown after the lsof command will have a PID number. Use that number to stop that process with the kill command. Stop any processes associated with python or apache2.
+*    Restart web application: python app.py & (within the virtual environment) Move back into your main project directory, activate the virtual environment, and start the web application. You should now be able to access your website in a web browser using its IP address or domain name.
 
 ## Linking Namecheap to Digital Ocean
