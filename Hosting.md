@@ -18,4 +18,5 @@ The page should now be setup, though it may take about 30 minutes to an hour unt
 
 ## Digital Ocean
 
-For the final phase of this project, we setup the hosting for our website using Digital Ocean.
+For the final phase of this project, we setup the hosting for our website using Digital Ocean. You can create an account on Digital Ocean for free, though you will have to enter payment information upon signing up. Next go to education.github.com/pack/offers. You should have signed up for a student developer pack. Scroll down to find the section for digital ocean and claim a promo code. Login to your Digital Ocean account and at the bottom select the "Have a Promo Code?" option and enter in the code you received from the GitHub student developer pack.
+
