@@ -20,3 +20,34 @@ The page should now be setup, though it may take about 30 minutes to an hour unt
 
 For the final phase of this project, we setup the hosting for our website using Digital Ocean. You can create an account on Digital Ocean for free, though you will have to enter payment information upon signing up. Next go to education.github.com/pack/offers. You should have signed up for a student developer pack. Scroll down to find the section for digital ocean and claim a promo code. Login to your Digital Ocean account and at the bottom select the "Have a Promo Code?" option and enter in the code you received from the GitHub student developer pack.
 
+After completing the above steps, select "Create a New Droplet" with the following options:
+
+Droplet Options -
+Choose an image: Ubuntu 16.04.2 x64 (should be selected by default)
+Choose a size: $5/mo (just choose the smallest, it should be fine)
+Add block storage: (skip)
+Choose a datacenter region: New York (should be selected by default)
+Select additional options: (skip)
+Add your SSH keys: (skip)
+Finalize and Create: 1 Droplet, Enter whatever name you want
+
+Once all of this is entered, click "Create". You should receive an email listing your Droplet Name, IP Address, Username and Default Password.
+
+Use SSH to login to your Droplet on Digital Ocean:
+you will be prompted to change your password
+
++    ssh root@<your_ip_address>
+
+Update and install apache:
+
++    sudo apt-get update
++    sudo apt-get install apache2
+
+Install Web Server Gateway Interface(WSGI):
+
++    sudo apt-get install libapache2-mod-wsgi python-dev
+
+Enable mod_wsgi with:
+
++    sudo a2enmod wsgi
+
