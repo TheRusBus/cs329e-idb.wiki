@@ -16,6 +16,10 @@
 
 [Hosting](https://github.com/TheRusBus/cs329e-idb/wiki/Hosting)
 
+[Self Critique](https://github.com/TheRusBus/cs329e-idb/wiki/Self-Critique)
+
+[User Stories](https://github.com/TheRusBus/cs329e-idb/wiki/User-Stories)
+
 [Citations](https://github.com/TheRusBus/cs329e-idb/wiki/Citations)
 
 [Tools](https://github.com/TheRusBus/cs329e-idb/wiki/Tools)
