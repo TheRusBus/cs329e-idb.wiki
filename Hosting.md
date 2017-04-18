@@ -69,10 +69,74 @@ Set up a virtual environment:
       sudo pip install virtualenv
       sudo virtualenv –p python3 venv
 
-You will now want to install Flask or install the needed python packages from requirements.txt:
+You will now want to install Flask or install the needed python packages from requirements.txt(make sure you are in the virtual environment when doing this):
    
       pip install Flask
 
 or
 
       pip install -r requirements.txt
+
+Test your installation by running python app.py within the virtual environment. If you get a message saying “Running on http://localhost:5000/” or “Running on http://127.0.0.1:5000/” your installation was successful.
+
+The setup will later require that your main project folder be a module. To do this in Python you will need to add a file called __init__.py, even if it is an empty file. Do this with:
+
+      touch /var/www/cs329e-idb/__init__.py.
+
+Next you will set up and enable a new virtual host. In the droplet terminal, enter:
+
+      sudo nano /etc/apache2/sites-available/cs329e-idb.conf
+
+Add the following lines of code to the file to configure the virtual host. Be sure to change
+the ServerName to your domain or cloud server’s IP address.
+
+       <VirtualHost *:80>
+       ServerName mywebsite.com
+       ServerAdmin admin@mywebsite.com
+       WSGIScriptAlias / /var/www/cs329e-idb/app.wsgi
+       <Directory /var/www/cs329e-idb/>
+       Order allow,deny
+       Allow from all
+       </Directory>
+       Alias /static /var/www/cs329e-idb/static
+       <Directory /var/www/cs329e-idb/static/>
+       Order allow,deny
+       Allow from all
+       </Directory>
+       ErrorLog ${APACHE_LOG_DIR}/error.log
+       LogLevel warn
+       CustomLog ${APACHE_LOG_DIR}/access.log combined
+       </VirtualHost>
+
+Save and close the file. Enable the virtual host with:
+
+      sudo a2ensite cs329e-idb
+
+Create the .wsgi file named app.wsgi with the following command:
+
+      sudo nano app.wsgi
+
+Add the following lines to the file:
+
+      #!/usr/bin/python
+      import sys
+      import logging
+      logging.basicConfig(stream=sys.stderr)
+      sys.path.insert(0,"/var/www/cs329e-idb/")
+      from app import app as application
+      application.secret_key = 'Add your secret key'
+
+Restart Apache by entering the following:
+
+      sudo service apache2 restart
+
+To check if everything is working properly, activate your virtual environment and run python app.py &. Navigate in a web browser to the domain name or IP address that you entered in your virtual host configuration.
+
+If you get a message saying “Address already in use” or you want to stop and restart your
+application, use the following steps:
+
++     Enter the command: lsof –i:80 This will display all currently running processes. If your website is running properly it will be listed with the command of “python” and <your_server’s_IP>:http (LISTEN) as its name. When initially setting up your server, if you received an “address already in use” message you will probably see several “apache2” commands listed.
++     Kill currently running processes: kill <PID> Each running process in the list shown after the lsof command will have a PID number. Use that number to stop that process with the kill command. Stop any processes associated with python or apache2.
++     Restart web application: python app.py & (within the virtual environment) Move back into your main project directory, activate the virtual environment, and start the web application. You should now be able to access your website in a web browser using its IP address or domain name.
+
+## Linking Namecheap to Digital Ocean
