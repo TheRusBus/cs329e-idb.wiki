@@ -51,3 +51,28 @@ Enable mod_wsgi with:
 
       sudo a2enmod wsgi
 
+Create a Flask Application:
+
+Move to the /var/www/ directory:
+
+      cd /var/www/
+Clone your project from GitHub:
+
+      git clone https://github.com/yourgithub/cs329e-idb.git
+Move into your project directory:
+
+      cd cs329e-idb
+
+Set up a virtual environment:
+
+      sudo apt-get install python-pip
+      sudo pip install virtualenv
+      sudo virtualenv –p python3 venv
+
+You will now want to install Flask or install the needed python packages from requirements.txt:
+   
+      pip install Flask
+
+or
+
+      pip install -r requirements.txt
