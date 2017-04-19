@@ -5,9 +5,9 @@ We used Flask to handle the linking between the pages of our website. In order t
 We then wrote a Python script called "app.py", saved outside of the three directories that were mentioned above, in which we defined all of the functions that were used to link pages together. In this script, we defined a routing function for each html page using the render_template() function and the @app_route() decorator. The following example shows how this was done for the scientist table page, whose html page is called "scientists.html".
 
 
-   `@app_route(/scientists)
-   def scientists():
-       return render_template("scientists.html")`
+    @app_route(/scientists)
+    def scientists():
+        return render_template("scientists.html")`
 
 
 The argument of the @app_route() decorator specifies the url extension that will be associated with the html page referenced in the linking function defined below. So in this case, the url path to the scientists page will be sciencebois.me/scientists. The argument of the render_template() function is the html page that should be displayed when the url specified in the decorator is accessed. So in this example, when sciencebois.me/scientists is typed in the address bar of a browser, Flask will display the html page "scientists.html".
