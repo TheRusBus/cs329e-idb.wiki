@@ -7,7 +7,7 @@ We then wrote a Python script called "app.py", saved outside of the three direct
 
     @app_route(/scientists)
     def scientists():
-        return render_template("scientists.html")`
+        return render_template("scientists.html")
 
 
 The argument of the @app_route() decorator specifies the url extension that will be associated with the html page referenced in the linking function defined below. So in this case, the url path to the scientists page will be sciencebois.me/scientists. The argument of the render_template() function is the html page that should be displayed when the url specified in the decorator is accessed. So in this example, when sciencebois.me/scientists is typed in the address bar of a browser, Flask will display the html page "scientists.html".
