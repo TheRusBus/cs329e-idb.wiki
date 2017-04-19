@@ -140,3 +140,27 @@ application, use the following steps:
 *    Restart web application: python app.py & (within the virtual environment) Move back into your main project directory, activate the virtual environment, and start the web application. You should now be able to access your website in a web browser using its IP address or domain name.
 
 ## Linking Namecheap to Digital Ocean
+
+This section will discuss how to link the Namecheap URL to Digital Ocean. First log in to your account on Namecheap, click on Domain List on the left-hand menu and click on manage for your domain name in the list.
+
+Scroll down to the Nameservers section and select the Custom DNS option on the drop-down menu. Add the following three server names to the list(one per line):
+
+*    ns1.digitalocean.com
+*    ns2.digitalocean.com
+*    ns3.digitalocean.com
+
+Save the changes, switch over to Digital Ocean and log in to your account. Select Networking from the top menu. Enter your domain name into the box and click on Add Domain.
+
+In the Create New Record section select CNAME and enter the following information:
+
+*    Hostname: www
+*    Is An Alias Of: @
+*    TTL(Seconds): 43200
+
+After adding that record, you should see it along with the three NS records you added previously and an A record. If you do not have an A record, select A and enter the following:
+
+*    Hostname: @
+*    Will Direct To: (your droplets IP Address)
+*    TTL(Seconds): 3600
+
+You should now be able to access your website through the domain name and IP Address. Note that it may take some time for new records to propagate through the DNS system.
