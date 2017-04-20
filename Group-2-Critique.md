@@ -8,7 +8,7 @@ Their home page was very funny.
 
 What did we learn from them?  
 Group two's project was essentially about authors, their most highly rated books, and the publisher's these books were published under.  
-We learned about good authors and the books that they wrote, as well as who published them. 
+We learned about good authors and the books that they wrote, as well as who published them.  
 We also learned a little bit about these authors, such as their birth year, their hometown, and when they first published a book.  
 
 What can they do better?  
