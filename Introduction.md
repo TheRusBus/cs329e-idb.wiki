@@ -1,3 +1,5 @@
+### Motivation:  
 The motivation behind our website is to educate users on a few major scientific fields and on some of the most influential scientists and impactful scientific discoveries in history. By providing a well organized accumulation  of this information, we can act as a quick resource for a curious-minded audience.  
 
+### Use Cases:  
 The group we are aiming to have use our website is comprised of students and general lovers of science. This was the motivation behind setting up an easy to navigate, no frills website which could be effortlessly accessed by anyone. Our website is comprised of a splash page with a nice and flashy image display, an about page giving information on the creators, a main overview page for each of the three categories addressed, and a more detailed individual page for each of the three subcategories.
