@@ -5,7 +5,7 @@ By clicking on the column names of the table, the user can sort the table in asc
 
 The table is paginated using a J-Query script which defines the displaying of three instances per page.  
 
-## Pagination Diagram:  
+### Pagination Diagram:  
 ![](http://i.imgur.com/8RBNbzc.png)
 
 ## Individual Page
