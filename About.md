@@ -14,7 +14,7 @@ We also include links to our Github statistics, the repository and the technical
 
 Finally, we list the tools we used with brief descriptions of each and links to sites about each one.
 
-These tools are:
+### Tools used in our project:
 
 -HTML
 
