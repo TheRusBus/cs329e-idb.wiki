@@ -5,6 +5,7 @@ Group two's about page is very well done. The placement of the pictures is reall
 Group two's use of relevant logos in their about page allows the user to easily see the tools used as well as provide a link to each cool.  
 Their tables were clear, concise, and easy to parse through and understand.  
 Their home page was very funny.  
+![](http://i.imgur.com/sOCO187.png)
 
 ### What did we learn from them?  
 Group two's project was essentially about authors, their most highly rated books, and the publisher's these books were published under.  
