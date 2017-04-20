@@ -1,3 +1,6 @@
+### User Stories:  
+
+
 1. The website should be hosted on Digital Ocean.
     Estimated time: 30 minutes, assuming each bullet point in the tutorial takes 5 minutes.
     Upon further analysis this won't take 30 minutes. It will probably take 15 minutes, as each bullet point contains such   
