@@ -4,4 +4,4 @@ The front-end of the website is implemented using static HTML, CSS and Javascrip
 
 ## Back-End Tools
 
-We utilized Flask and Python to implement the back-end of our website.
+We utilized Flask and Python to implement the back-end of our website. The details of this are explain in the Back End section of the wiki. 
