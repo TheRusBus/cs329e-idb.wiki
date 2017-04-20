@@ -7,3 +7,7 @@ The table is paginated using a J-Query script which defines the displaying of th
 
 ## Individual Page
 The individual page for each scientist has a detailed account of the overview of the scientist. This often includes their various accomplishments in the fields they participated in and a little bit of history about who they were. After that included is how they relate specifically to the invention or discovery they are paired to. This includes a bit of history and a more detailed account of how they came about discovering or inventing their great invention/theory. This gives a more in depth view of how they operated as a scientist and often how they interacted with others.
+
+
+
+![](http://i.imgur.com/1nAdKZQ.png)
